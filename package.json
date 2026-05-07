@@ -1,0 +1,22 @@
+{
+  "name": "casalli-transporte",
+  "version": "1.0.0",
+  "description": "Sistema de transporte com vans da Casalli Transporte",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build process not defined yet.'"
+  },
+  "keywords": [
+    "transporte",
+    "vans",
+    "casalli",
+    "serviços"
+  ],
+  "author": "Casalli Transporte",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
