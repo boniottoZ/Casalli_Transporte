@@ -23,11 +23,18 @@ const contactForm = document.querySelector('.contato-form');
 contactForm?.addEventListener('submit', (e) => {
     e.preventDefault();
     
-    const formData = new FormData(contactForm);
-    
+    const successMsg = contactForm.querySelector('.form-success');
+    const submitBtn = contactForm.querySelector('button[type="submit"]');
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Enviando...';
+
     // Simulação de envio
-    alert('Mensagem enviada com sucesso! Entraremos em contato em breve.');
-    contactForm.reset();
+    setTimeout(() => {
+        contactForm.reset();
+        submitBtn.style.display = 'none';
+        successMsg.style.display = 'block';
+    }, 800);
 });
 
 // Ativar link da navegação conforme scroll
